@@ -6,9 +6,9 @@
 
 ### 玩法分册
 
-按一个经营日的顺序查阅 [`docs/需求/system-design/`](docs/需求/system-design/) 下的四份设计。
+按一个经营日的顺序查阅 [`docs/需求/系统/`](docs/需求/系统/) 下的四份设计。
 
-1. [种植与钓采](docs/需求/system-design/farming.md) — 作物生长、浇水、钓鱼与采集
-2. [加工、库存与菜单](docs/需求/system-design/kitchen.md) — 磨粉、配方、原料预留与开门备餐
-3. [餐厅服务与营地](docs/需求/system-design/service.md) — 迎宾、传菜、错菜补救与营地团餐
-4. [经营成长与账本](docs/需求/system-design/progression.md) — 排班、装修、星之路与两日收支示例
+1. [种植与钓采](docs/需求/系统/farming.md) — 作物生长、浇水、钓鱼与采集
+2. [加工、库存与菜单](docs/需求/系统/kitchen.md) — 磨粉、配方、原料预留与开门备餐
+3. [餐厅服务与营地](docs/需求/系统/service.md) — 迎宾、传菜、错菜补救与营地团餐
+4. [经营成长与账本](docs/需求/系统/progression.md) — 排班、装修、星之路与两日收支示例
